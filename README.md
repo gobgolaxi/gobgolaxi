@@ -1,34 +1,50 @@
 <div align="center">
-  <img src="https://oculusai.space/logo.png" alt="OculusAI" width="72" height="72" />
-  <h1>gobgolaxi</h1>
-  <p>Minecraft Java · Machine Learning · Backend &amp; Web</p>
 
-  <p>
-    <a href="https://oculusai.space">
-      <img src="https://img.shields.io/badge/Website-oculusai.space-6d5ef6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-    </a>
-    <a href="https://github.com/gobgolaxi/OculusAI">
-      <img src="https://img.shields.io/badge/Project-OculusAI-2ea043?style=for-the-badge&logo=github&logoColor=white" alt="OculusAI" />
-    </a>
-  </p>
+<pre>
+              ___.                 .__                .__ 
+   ____  ____ \_ |__   ____   ____ |  | _____  ___  __|__|
+  / ___\/  _ \ | __ \ / ___\ /  _ \|  | \__  \ \  \/  /  |
+ / /_/  > <_> )| \_\ \ /_/  > <_> )  |__/ __ \_ >    <|  |
+ \___  / \____/|___  /\___  / \____/|____(____  /__/\_ \__|
+/_____/            \//_____/                  \/      \/   
+</pre>
 
-  <p>
-    <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-    <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-    <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-    <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  </p>
+```text
+Java | Machine Learning | Anti-Cheat Systems | Backend
+```
 
-  <br />
+<br/>
 
-  <a href="https://github.com/gobgolaxi/OculusAI">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gobgolaxi&repo=OculusAI&theme=transparent&title_color=a59dff&icon_color=6d5ef6&text_color=9ca3af&border_color=232a3a" alt="OculusAI Repo" />
-  </a>
+<h3>STACK</h3>
 
-  <br /><br />
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PyTorch-000000?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/FastAPI-161B22?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+</p>
 
-  <img src="https://github-readme-stats.vercel.app/api?username=gobgolaxi&show_icons=true&theme=transparent&title_color=a59dff&icon_color=6d5ef6&text_color=9ca3af&border_color=232a3a&hide_rank=true" alt="GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gobgolaxi&layout=compact&theme=transparent&title_color=a59dff&text_color=9ca3af&border_color=232a3a" alt="Top Languages" height="150" />
+<br/>
+
+<h3>PROJECTS</h3>
+
+| Project | Description | Link |
+|---|---|---|
+| **OculusAI** | Neural network anticheat for Paper & Folia (1.16.5–26.3) | [oculusai.space](https://oculusai.space) |
+
+<br/>
+
+<h3>METRICS</h3>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gobgolaxi&background=0D1117&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=8B949E&currStreakLabel=FFFFFF&sideLabels=8B949E&dates=484F58&hide_border=false" alt="Streak Stats" width="82%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=gobgolaxi&show_icons=true&bg_color=0D1117&title_color=FFFFFF&text_color=8B949E&icon_color=FFFFFF&border_color=30363D&hide_border=false" width="48%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gobgolaxi&layout=compact&bg_color=0D1117&title_color=FFFFFF&text_color=8B949E&border_color=30363D&hide_border=false" width="37%" alt="Top Languages" />
+</p>
+
 </div>
